@@ -1,4 +1,17 @@
-⚙️ Trkey Wiki - Getting StartedTo unlock the full potential of Trkey, follow these setup steps.1. Essential Tools & HardwareA Compatible Web Browser: Trkey leverages the Web Serial API, which is best supported by Chromium-based browsers (e.g., Google Chrome, Microsoft Edge).Your Trkey Macropad: This guide assumes you have a Raspberry Pi Pico-based macropad.CircuitPython Firmware: Ensure your Pico is running the latest stable version of CircuitPython firmware. You can find installation instructions and downloads on the [CircuitPython website](https://circuitpython.org/downloads).2. Prepare Your Pico's Brains: usb_file_server.pyYour Pico needs a special Python script to understand and respond to the commands sent by the Trkey Configurator. This script, usb_file_server.py, acts as a communication bridge.# usb_file_server.py
+⚙️ Trkey Wiki - Getting Started
+To unlock the full potential of Trkey, follow these setup steps.
+
+1. Essential Tools & Hardware
+A Compatible Web Browser: Trkey leverages the Web Serial API, which is best supported by Chromium-based browsers (e.g., Google Chrome, Microsoft Edge).
+
+Your Trkey Macropad: This guide assumes you have a Raspberry Pi Pico-based macropad.
+
+CircuitPython Firmware: Ensure your Pico is running the latest stable version of CircuitPython firmware. You can find installation instructions and downloads on the [CircuitPython website](https://circuitpython.org/downloads).
+
+2. Prepare Your Pico's Brains: usb_file_server.py
+Your Pico needs a special Python script to understand and respond to the commands sent by the Trkey Configurator. This script, usb_file_server.py, acts as a communication bridge.
+
+# usb_file_server.py
 
 import os
 import usb_cdc
