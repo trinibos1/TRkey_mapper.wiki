@@ -6,7 +6,7 @@ Welcome to the Trkey Wiki, your comprehensive guide to the Trkey Configurator. T
 
 An overview of all the powerful capabilities of the Trkey Configurator.
 
-[Getting Started](https://www.google.com/search?q=trkey_wiki_getting_started)
+[Getting Started](https://github.com/trinibos1/Trkey_macro/wiki/Getting-started)
 
 A step-by-step guide to setting up your hardware and firmware, including the necessary code files.
 
