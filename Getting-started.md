@@ -13,11 +13,11 @@ Unlock the full potential of Trkey by following these setup steps. This guide as
 
 ---
 
-## 2. Prepare Your Pico's “Brain” – `usb_file_server.py`
+## 2. Prepare Your Pico's “Brain” – `webserial_fs.py`
 
 Your Pico needs a Python script to handle commands from the Trkey Configurator. The `usb_file_server.py` script acts as a USB communication bridge.
 
-### `usb_file_server.py`
+### `webserial_fs.py`
 
 ```python
 import os
@@ -240,7 +240,7 @@ print(f"Key Pressed -> Layer {current_layer}, Key {key_pressed}: Action={action}
 
 ### ✅ Summary
 
-1. **Install CircuitPython** and upload `usb_file_server.py`.
+1. **Install CircuitPython** and upload `webserial_fs.py`.
 2. **Upload JSON keymap** via `PUT keymap.json`.
 3. **Load JSON in your firmware** to assign keycodes and macros.
 4. **Use helper functions** to read actions, handle layers, and trigger macros.
